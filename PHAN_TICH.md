@@ -68,4 +68,4 @@ Tổng cửa sổ đầu ngày 0..2 = 2550.
 
 Tính lại từng cửa sổ cần (n-k+1)(k-1) phép cộng, O(nk). Cửa sổ trượt cần k-1 phép cộng khởi tạo và n-k phép cộng khi trượt, tổng n-1 phép cộng, cùng n-k phép trừ; thời gian O(n). cheapest_stay và stays_within tái sử dụng window_totals rồi duyệt totals, O(n).
 
-Với n=365.000, k=90.000: có 275.001 cửa sổ. Tính lại cần 275.001*89.999 = 24.749.989.999 phép cộng. Cửa sổ trượt cần 89.999+275.000 = 364.999 phép cộng và 275.000 phép trừ.
+Với n=365.000, k=90.000: có 275.001 cửa sổ. Tính lại cần 275.001*89.999 = 24.749.814.999 phép cộng. Cửa sổ trượt cần 89.999+275.000 = 364.999 phép cộng và 275.000 phép trừ.
