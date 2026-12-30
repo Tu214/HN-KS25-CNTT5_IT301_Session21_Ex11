@@ -1,4 +1,4 @@
-""""Tim ky nghi k dem lien tiep re nhat bang cua so truot."""
+"""Tim ky nghi k dem lien tiep re nhat bang cua so truot."""
 
 def window_totals(nightly, k):
     if k <= 0:
